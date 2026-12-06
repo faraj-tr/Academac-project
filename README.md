@@ -1,5 +1,11 @@
 # 📚 مركز إبداع التعليمي - نموذج التسجيل الاحترافي
 
+## Project overview
+
+This front-end practice project implements a multi-step Arabic registration form for Edu Creativity Center. It uses HTML, CSS, and JavaScript. Registration submission is integrated with Google Apps Script.
+
+Open [index (1).html](index%20%281%29.html) to preview the form locally. Keep [style.css](style.css), [script.js](script.js), and [logo1.png](logo1.png) together. Use synthetic data and a dedicated test deployment if you need to test submission.
+
 ## 🎯 نظرة عامة على المشروع
 
 نموذج تسجيل متعدد الخطوات مصمم بشكل احترافي لمركز إبداع التعليمي، يتميز بواجهة مستخدم عصرية وتجربة تفاعلية سلسة.
@@ -11,10 +17,10 @@
 ```
 project/
 │
-├── index.html          # الهيكل الأساسي للصفحة
+├── index (1).html          # الهيكل الأساسي للصفحة
 ├── style.css           # التنسيقات والتصميم
 ├── script.js           # الوظائف والتفاعلات
-├── logo1.png           # شعار المركز (يجب إضافته)
+├── logo1.png           # شعار المركز
 └── README.md           # هذا الملف
 ```
 
@@ -32,7 +38,7 @@ project/
 
 ### الطريقة الأولى: التشغيل المباشر
 1. ضع جميع الملفات في نفس المجلد
-2. افتح ملف `index.html` في المتصفح
+2. افتح ملف `index (1).html` في المتصفح
 3. ابدأ في استخدام النموذج مباشرة
 
 ### الطريقة الثانية: باستخدام خادم محلي
@@ -41,7 +47,7 @@ project/
 python -m http.server 8000
 
 # أو باستخدام Live Server في VS Code
-# انقر بزر الماوس الأيمن على index.html
+# انقر بزر الماوس الأيمن على index (1).html
 # اختر "Open with Live Server"
 ```
 
@@ -142,7 +148,7 @@ const provinces = {
 };
 ```
 
-ثم أضف الدولة في ملف `index.html`:
+ثم أضف الدولة في ملف `index (1).html`:
 
 ```html
 <option value="اسم_الدولة">اسم_الدولة 🏳️</option>
@@ -150,7 +156,7 @@ const provinces = {
 
 ### تغيير الشعار
 - استبدل ملف `logo1.png` بشعارك
-- أو غيّر المسار في `index.html` (السطر 75 تقريباً):
+- أو غيّر المسار في `index (1).html` (السطر 75 تقريباً):
 
 ```html
 <img src="مسار_شعارك.png" alt="...">
@@ -304,7 +310,7 @@ form.addEventListener('submit', async (e) => {
 **الحل:** تأكد من:
 - وجود ملف `logo1.png` في نفس المجلد
 - صحة اسم الملف (حساس لحالة الأحرف)
-- صحة مسار الملف في `index.html`
+- صحة مسار الملف في `index (1).html`
 
 ### النموذج لا يُرسل
 **الحل:** افتح Console في المتصفح (F12) وتحقق من:
@@ -315,13 +321,13 @@ form.addEventListener('submit', async (e) => {
 ### التنسيقات لا تعمل
 **الحل:** تأكد من:
 - وجود ملف `style.css` في نفس المجلد
-- صحة الربط في `index.html`
+- صحة الربط في `index (1).html`
 - تحميل الخطوط من Google Fonts
 
 ### الوظائف لا تعمل
 **الحل:** تأكد من:
 - وجود ملف `script.js` في نفس المجلد
-- صحة الربط في نهاية `index.html`
+- صحة الربط في نهاية `index (1).html`
 - تفعيل JavaScript في المتصفح
 
 ---
